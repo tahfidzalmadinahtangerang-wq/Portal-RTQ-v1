@@ -1,8 +1,8 @@
 #login{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px;background:#eefaf1;overflow:auto;font-family:'Plus Jakarta Sans',sans-serif;color:#0f2a1a}
 .lbox{width:min(100%,400px);text-align:center;animation:up .6s ease both}
 .lpanel{padding:20px}.lside{display:none}
-.lbox svg{width:112px;height:112px;margin:auto;padding:16px;border-radius:32px;background:#fff;box-shadow:0 14px 30px -10px #16a34a66}
-.lbox svg path{fill:#16a34a;fill-opacity:0;stroke:#15803d;stroke-width:2;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s ease forwards,fill .8s 1.7s forwards}
+.lbox svg{width:190px;height:190px;margin:auto}
+.lbox svg path{fill-opacity:0;stroke-width:5;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s ease forwards,fill .8s 1.7s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}@keyframes fill{to{fill-opacity:1}}
 @keyframes up{from{opacity:0;transform:translateY(18px)}}
 .lbox input,.adm input,.adm select,#pres select,#pres input,.xf input{width:100%;border:1px solid #cfe8d6;border-radius:14px;padding:12px 14px;margin:5px 0;background:#fff;color:#0f2a1a;font-size:14px}
