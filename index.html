@@ -143,7 +143,7 @@
             }
         }
     </style>
-<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#16a34a"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="addon.css">
+<link rel="manifest" href="manifest.json?v=4"><meta name="theme-color" content="#16a34a"><link rel="apple-touch-icon" href="icon-192.png?v=4"><link rel="stylesheet" href="addon.css?v=4">
 <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
 <body class="flex items-center justify-center sm:p-4 font-sans text-slate-800 dark:text-slate-100">
@@ -183,7 +183,7 @@
                             <i id="theme-icon" data-lucide="moon" class="w-[18px] h-[18px]"></i>
                         </button>
                         <!-- Tombol Akun & Notifikasi -->
-                        <button onclick="openModal('modal-akun')" title="Akun Mursyid, Mudir & Notifikasi" class="relative w-10 h-10 rounded-full bg-white dark:bg-slate-900 shadow-card border border-slate-100 dark:border-slate-800 flex items-center justify-center text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800 active:scale-95 transition">
+                        <button onclick="openModal('modal-akun')" title="Akun Musyrif, Mudir & Notifikasi" class="relative w-10 h-10 rounded-full bg-white dark:bg-slate-900 shadow-card border border-slate-100 dark:border-slate-800 flex items-center justify-center text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800 active:scale-95 transition">
                             <i data-lucide="bell" class="w-[18px] h-[18px]"></i>
                             <span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-emerald-500"></span>
                         </button>
@@ -327,10 +327,10 @@
                     <input type="text" id="search-santri" oninput="renderAll()" placeholder="Cari nama, NIS, kelas, atau kamar..." class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl pl-9 pr-3 py-2 text-xs text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-500 shadow-sm">
                 </div>
 
-                <!-- Filter Ustadz Mursyid -->
+                <!-- Filter Ustadz Musyrif -->
                 <div id="filter-bar-santri" class="hidden bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900 rounded-xl p-2.5 flex items-center justify-between gap-2">
                     <span class="text-[11px] font-bold text-emerald-800 dark:text-emerald-300 shrink-0 flex items-center gap-1">
-                        <i data-lucide="filter" class="w-3.5 h-3.5"></i> Mursyid:
+                        <i data-lucide="filter" class="w-3.5 h-3.5"></i> Musyrif:
                     </span>
                     <select onchange="onMudirFilterChange(this.value)" class="mursyid-filter-select w-full text-xs font-semibold bg-white dark:bg-slate-900 border border-emerald-200 dark:border-slate-700 rounded-lg px-2 py-1 text-emerald-900 dark:text-slate-100 focus:outline-none"></select>
                 </div>
@@ -371,10 +371,10 @@
                     </button>
                 </div>
 
-                <!-- Filter Mursyid -->
+                <!-- Filter Musyrif -->
                 <div id="filter-bar-tahfidz" class="hidden bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900 rounded-xl p-2.5 flex items-center justify-between gap-2">
                     <span class="text-[11px] font-bold text-emerald-800 dark:text-emerald-300 shrink-0 flex items-center gap-1">
-                        <i data-lucide="filter" class="w-3.5 h-3.5"></i> Mursyid:
+                        <i data-lucide="filter" class="w-3.5 h-3.5"></i> Musyrif:
                     </span>
                     <select onchange="onMudirFilterChange(this.value)" class="mursyid-filter-select w-full text-xs font-semibold bg-white dark:bg-slate-900 border border-emerald-200 dark:border-slate-700 rounded-lg px-2 py-1 text-emerald-900 dark:text-slate-100 focus:outline-none"></select>
                 </div>
@@ -456,7 +456,7 @@
                     </div>
                     <div>
                         <h3 id="profile-teacher-name" class="text-base font-display font-bold text-slate-900 dark:text-white">Ustadz Ahmad Fauzi</h3>
-                        <p id="profile-role-text" class="text-xs font-medium text-emerald-700 dark:text-emerald-400">Ustadz Mursyid (Tahfidz &amp; Fiqih)</p>
+                        <p id="profile-role-text" class="text-xs font-medium text-emerald-700 dark:text-emerald-400">Ustadz Musyrif (Tahfidz &amp; Fiqih)</p>
                         <span id="profile-pesantren-badge" class="inline-block mt-1.5 px-3 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-[11px] font-semibold">Rumah Tahfidz Al Madinah Tangerang</span>
                     </div>
                     <div class="pt-1 flex justify-center">
@@ -469,7 +469,7 @@
                     <div class="flex items-center justify-between">
                         <div>
                             <p class="text-[10px] uppercase tracking-wider font-semibold text-emerald-200">Dashboard Pimpinan</p>
-                            <h4 class="font-display font-bold text-sm">Pantauan Seluruh Guru Mursyid</h4>
+                            <h4 class="font-display font-bold text-sm">Pantauan Seluruh Guru Musyrif</h4>
                         </div>
                         <i data-lucide="shield-check" class="w-6 h-6 text-emerald-300"></i>
                     </div>
@@ -495,7 +495,7 @@
                         <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
                     </button>
                     <button onclick="openModal('modal-akun')" class="w-full flex items-center justify-between p-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800/70 transition text-sm font-medium text-slate-700 dark:text-slate-200">
-                        <span class="flex items-center gap-3"><i data-lucide="user-cog" class="w-4 h-4 text-emerald-600"></i> Ganti Akun Mursyid / Mudir</span>
+                        <span class="flex items-center gap-3"><i data-lucide="user-cog" class="w-4 h-4 text-emerald-600"></i> Ganti Akun Musyrif / Mudir</span>
                         <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
                     </button>
                 </div>
@@ -517,7 +517,7 @@
 
                 <div id="filter-bar-adab" class="hidden bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900 rounded-xl p-2.5 flex items-center justify-between gap-2">
                     <span class="text-[11px] font-bold text-emerald-800 dark:text-emerald-300 shrink-0 flex items-center gap-1">
-                        <i data-lucide="filter" class="w-3.5 h-3.5"></i> Mursyid:
+                        <i data-lucide="filter" class="w-3.5 h-3.5"></i> Musyrif:
                     </span>
                     <select onchange="onMudirFilterChange(this.value)" class="mursyid-filter-select w-full text-xs font-semibold bg-white dark:bg-slate-900 border border-emerald-200 dark:border-slate-700 rounded-lg px-2 py-1 text-emerald-900 dark:text-slate-100 focus:outline-none"></select>
                 </div>
@@ -556,21 +556,21 @@
         <div id="toast-msg" class="hidden fixed sm:absolute bottom-20 left-1/2 -translate-x-1/2 z-[70] bg-slate-900 dark:bg-emerald-700 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-lg whitespace-nowrap max-w-[90%] truncate pointer-events-none"></div>
 
         <!-- ============================================================
-             MODAL: GANTI AKUN MURSYID / MUDIR & MODE DATA
+             MODAL: GANTI AKUN MUSYRIF / MUDIR & MODE DATA
              ============================================================ -->
         <div id="modal-akun" class="modal-overlay hidden fixed sm:absolute inset-0 bg-slate-900/60 backdrop-blur-sm z-40 flex items-end sm:items-center justify-center p-0 sm:p-4">
             <div class="bg-white dark:bg-slate-900 w-full rounded-t-3xl sm:rounded-3xl p-5 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto border border-slate-100 dark:border-slate-800">
                 <div class="flex items-center justify-between">
                     <div>
                         <h3 class="font-display font-bold text-base text-slate-900 dark:text-white">Akses Akun &amp; Pantauan</h3>
-                        <p class="text-[11px] text-slate-500 dark:text-slate-400">Pilih Ustadz Mursyid atau masuk sebagai Mudir</p>
+                        <p class="text-[11px] text-slate-500 dark:text-slate-400">Pilih Ustadz Musyrif atau masuk sebagai Mudir</p>
                     </div>
                     <button onclick="closeModal('modal-akun')" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-500"><i data-lucide="x" class="w-4 h-4"></i></button>
                 </div>
 
                 <div class="bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 rounded-2xl p-3 space-y-2">
                     <p class="text-[11px] font-bold text-slate-700 dark:text-slate-200 flex items-center gap-1.5">
-                        <i data-lucide="database" class="w-3.5 h-3.5 text-emerald-600"></i> Mode Akses Data Guru Mursyid
+                        <i data-lucide="database" class="w-3.5 h-3.5 text-emerald-600"></i> Mode Akses Data Guru Musyrif
                     </p>
                     <div class="grid grid-cols-2 gap-1.5">
                         <button type="button" onclick="setDataAccessMode('terpisah')" id="btn-mode-terpisah" class="py-2 px-2 rounded-xl text-[11px] font-bold border transition">
@@ -588,7 +588,7 @@
                 </div>
 
                 <form onsubmit="handleAddMursyid(event)" class="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-2">
-                    <p class="text-[11px] font-bold text-slate-700 dark:text-slate-200">Tambah Guru Mursyid Baru</p>
+                    <p class="text-[11px] font-bold text-slate-700 dark:text-slate-200">Tambah Guru Musyrif Baru</p>
                     <div class="flex gap-2">
                         <input type="text" id="inp-new-mursyid" placeholder="Nama Ustadz / Ustadzah" required class="flex-1 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-500">
                         <button type="submit" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl shrink-0">Tambah</button>
@@ -611,7 +611,7 @@
                 </div>
                 <form onsubmit="handleSaveSettings(event)" class="space-y-3">
                     <div>
-                        <label class="text-xs font-semibold text-slate-600 dark:text-slate-300">Nama Ustadz Mursyid / Aktif</label>
+                        <label class="text-xs font-semibold text-slate-600 dark:text-slate-300">Nama Ustadz Musyrif / Aktif</label>
                         <input type="text" id="input-setting-guru" required class="w-full mt-1 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
                     </div>
                     <div>
@@ -671,7 +671,7 @@
                         <input type="text" id="inp-santri-nis" placeholder="Otomatis jika dikosongkan" class="w-full mt-1 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
                     </div>
                     <div>
-                        <label class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">Ustadz Mursyid Pembimbing</label>
+                        <label class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">Ustadz Musyrif Pembimbing</label>
                         <select id="inp-santri-mursyid" class="w-full mt-1 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"></select>
                     </div>
                     <button type="submit" id="btn-submit-santri" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold text-sm py-3 rounded-xl shadow-sm transition">Simpan Data Santri</button>
@@ -897,7 +897,7 @@
                     </button>
                     <div class="min-w-0">
                         <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white truncate">Rapor Resmi Santri</h3>
-                        <p class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Edit Logo, Stempel, Mudir, Mursyid &amp; Nilai</p>
+                        <p class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Edit Logo, Stempel, Mudir, Musyrif &amp; Nilai</p>
                     </div>
                 </div>
                 <div class="flex items-center gap-1.5 sm:gap-2 flex-wrap">
@@ -946,7 +946,7 @@
                 <!-- Sub-tab Editor Rapor -->
                 <div class="flex flex-wrap gap-1.5">
                     <button type="button" onclick="switchRaporEditorTab('kop-logo')" data-rtab="kop-logo" class="rapor-etab-btn px-3 py-1.5 rounded-lg text-[11px] font-bold bg-emerald-600 text-white">1. Kop, Space &amp; Upload Logo</button>
-                    <button type="button" onclick="switchRaporEditorTab('stempel-ttd')" data-rtab="stempel-ttd" class="rapor-etab-btn px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">2. Stempel, Mudir &amp; Mursyid</button>
+                    <button type="button" onclick="switchRaporEditorTab('stempel-ttd')" data-rtab="stempel-ttd" class="rapor-etab-btn px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">2. Stempel, Mudir &amp; Musyrif</button>
                     <button type="button" onclick="switchRaporEditorTab('absen-catatan')" data-rtab="absen-catatan" class="rapor-etab-btn px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">3. Presensi &amp; Catatan</button>
                     <button type="button" onclick="switchRaporEditorTab('nilai-santri')" data-rtab="nilai-santri" class="rapor-etab-btn px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">4. Edit Nilai Ujian Santri</button>
                 </div>
@@ -1015,14 +1015,14 @@
                     </div>
                 </div>
 
-                <!-- Tab 2: Stempel, Mudir & Mursyid -->
+                <!-- Tab 2: Stempel, Mudir & Musyrif -->
                 <div id="rtab-stempel-ttd" class="rapor-etab-panel hidden grid grid-cols-1 sm:grid-cols-12 gap-2.5 text-xs">
                     <div class="sm:col-span-12 flex items-center justify-between bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2">
                         <span class="font-bold text-slate-700 dark:text-slate-200 text-[11px]">Tampilkan Stempel Resmi Mudir di Tanda Tangan</span>
                         <input type="checkbox" id="rapor-toggle-stamp" checked onchange="syncRaporEditorFromInputs()" class="accent-emerald-600 w-4 h-4 rounded">
                     </div>
                     <div class="sm:col-span-4">
-                        <label class="block text-[10px] font-bold text-slate-500 uppercase">Nama Ustadz Mursyid (di Rapor)</label>
+                        <label class="block text-[10px] font-bold text-slate-500 uppercase">Nama Ustadz Musyrif (di Rapor)</label>
                         <input type="text" id="ed-rapor-mursyid" oninput="syncRaporEditorFromInputs()" class="w-full mt-0.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-2.5 py-1.5 font-semibold">
                     </div>
                     <div class="sm:col-span-4">
@@ -1088,7 +1088,7 @@
                         <button type="button" onclick="saveRaporBrandSettings()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-1.5 px-3 rounded-lg text-[11px]">Simpan Permanen Kop</button>
                     </div>
                     <div class="sm:col-span-12">
-                        <label class="block text-[9px] font-bold text-slate-500 uppercase">Catatan Ustadz Mursyid untuk Orang Tua / Wali Murid</label>
+                        <label class="block text-[9px] font-bold text-slate-500 uppercase">Catatan Ustadz Musyrif untuk Orang Tua / Wali Murid</label>
                         <input type="text" id="rapor-catatan-umum" oninput="renderRaporPreview()" class="w-full mt-0.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-2.5 py-1.5">
                     </div>
                 </div>
@@ -1370,7 +1370,7 @@
             },
             pengumuman: [
                 { id: 'p1', judul: 'Ujian Tasmi\' Akhir Semester Ganjil', isi: 'Pelaksanaan ujian tasmi\' Juz 30 & 29 dimulai Senin pekan depan pukul 07.30 WIB di Masjid Utama.', tanggal: '22 Des 2026' },
-                { id: 'p2', judul: 'Pembagian Rapor & Pertemuan Wali Santri', isi: 'Diharapkan seluruh Ustadz Mursyid melengkapi nilai tahfidz, ujian tertulis, dan catatan adab santri.', tanggal: '20 Des 2026' }
+                { id: 'p2', judul: 'Pembagian Rapor & Pertemuan Wali Santri', isi: 'Diharapkan seluruh Ustadz Musyrif melengkapi nilai tahfidz, ujian tertulis, dan catatan adab santri.', tanggal: '20 Des 2026' }
             ],
             activeSubtab: 'setoran',
             pendingDelete: null
@@ -1591,7 +1591,7 @@
             document.getElementById('pesantren-name-header').querySelector('span').textContent = st.pesantrenNama;
             document.getElementById('home-semester-badge').textContent = st.tahunAjaran;
             document.getElementById('profile-teacher-name').textContent = isMudir ? st.mudirNama : st.guruNama;
-            document.getElementById('profile-role-text').textContent = isMudir ? 'Mudir / Pimpinan Pesantren' : 'Ustadz Mursyid (Tahfidz & Diniyah)';
+            document.getElementById('profile-role-text').textContent = isMudir ? 'Mudir / Pimpinan Pesantren' : 'Ustadz Musyrif (Tahfidz & Diniyah)';
             document.getElementById('profile-pesantren-badge').textContent = st.pesantrenNama;
             document.getElementById('profile-datamode-badge').textContent = isMudir
                 ? 'Mode: Pantauan Seluruh Santri'
@@ -1603,7 +1603,7 @@
                 if (bar) bar.classList.toggle('hidden', !isMudir);
             });
             document.querySelectorAll('.mursyid-filter-select').forEach(sel => {
-                sel.innerHTML = `<option value="semua">Semua Ustadz Mursyid</option>` +
+                sel.innerHTML = `<option value="semua">Semua Ustadz Musyrif</option>` +
                     window.appState.mursyidAccounts.map(m => `<option value="${escapeHtml(m)}" ${st.mudirFilter === m ? 'selected' : ''}>${escapeHtml(m)}</option>`).join('');
             });
 
@@ -1653,7 +1653,7 @@
                 return `
                 <button type="button" onclick="switchAccount('mursyid', '${escapeHtml(m)}')" class="w-full p-3 rounded-2xl border text-left flex items-center justify-between transition ${active ? 'bg-emerald-50 dark:bg-emerald-950/60 border-emerald-500' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700'}">
                     <div>
-                        <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">Ustadz Mursyid</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">Ustadz Musyrif</span>
                         <p class="text-xs font-bold text-slate-900 dark:text-white">${escapeHtml(m)}</p>
                     </div>
                     ${active ? '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-600 text-white">Aktif</span>' : ''}
@@ -1696,7 +1696,7 @@
             inp.value = '';
             renderAccountModal();
             applySettingsToUI();
-            showToast(`Mursyid ${nama} ditambahkan`);
+            showToast(`Musyrif ${nama} ditambahkan`);
         };
 
         window.handleSaveSettings = function(e) {
@@ -2610,7 +2610,7 @@
                         <td class="py-0.5">${escapeHtml(santriObj.kamar)}</td>
                     </tr>
                     <tr>
-                        <td class="py-0.5 font-semibold">Ustadz Mursyid</td>
+                        <td class="py-0.5 font-semibold">Ustadz Musyrif</td>
                         <td class="py-0.5">:</td>
                         <td class="py-0.5">${escapeHtml(mursyidTtd)}</td>
                         <td class="py-0.5 font-semibold">Capaian Setoran</td>
@@ -2677,7 +2677,7 @@
                 <!-- BAGIAN C: AKHLAQ, ADAB & PRESENSI -->
                 <div class="grid grid-cols-12 gap-3 mb-4 rapor-page-break-avoid">
                     <div class="col-span-7">
-                        <h3 class="font-bold text-[12px] uppercase tracking-wide text-emerald-950 mb-1.5">C. Akhlaq, Adab &amp; Catatan Mursyid</h3>
+                        <h3 class="font-bold text-[12px] uppercase tracking-wide text-emerald-950 mb-1.5">C. Akhlaq, Adab &amp; Catatan Musyrif</h3>
                         <div class="border border-slate-700 p-2.5 text-[11px] space-y-1.5 min-h-[84px]">
                             <p><strong>Poin Apresiasi Adab:</strong> +${poinPositif} poin · <strong>Catatan Pembinaan:</strong> ${poinKurang > 0 ? '-' + poinKurang + ' poin' : 'Nihil'}</p>
                             <p class="italic text-slate-800">"${escapeHtml(catatanUmum)}"</p>
@@ -2708,7 +2708,7 @@
                     <div class="flex flex-col justify-between min-h-[115px]">
                         <div>
                             <p class="text-transparent select-none">.</p>
-                            <p>Ustadz Mursyid,</p>
+                            <p>Ustadz Musyrif,</p>
                         </div>
                         <div>
                             <p class="font-bold underline underline-offset-4">${escapeHtml(mursyidTtd)}</p>
@@ -2745,7 +2745,7 @@
 
         window.copyRaporSummaryWA = function() {
             const ctx = getRaporContext();
-            const text = `*LAPORAN EVALUASI SANTRI*\n*${ctx.rc.pesantrenNama}*\nPeriode: ${ctx.periode}\n\nNama: *${ctx.santriObj.nama}* (${ctx.santriObj.kelas})\nRata-rata Ujian Tahfidz: *${ctx.avgTahfidz ?? '-'}*\nRata-rata Ujian Tertulis: *${ctx.avgTertulis ?? '-'}*\nPresensi: Hadir ${ctx.hadir}, Sakit ${ctx.sakit}, Izin ${ctx.izin}, Alpa ${ctx.alpa}\n\nCatatan Mursyid:\n_${ctx.catatanUmum}_\n\n_Jazakumullahu khairan katsiran._`;
+            const text = `*LAPORAN EVALUASI SANTRI*\n*${ctx.rc.pesantrenNama}*\nPeriode: ${ctx.periode}\n\nNama: *${ctx.santriObj.nama}* (${ctx.santriObj.kelas})\nRata-rata Ujian Tahfidz: *${ctx.avgTahfidz ?? '-'}*\nRata-rata Ujian Tertulis: *${ctx.avgTertulis ?? '-'}*\nPresensi: Hadir ${ctx.hadir}, Sakit ${ctx.sakit}, Izin ${ctx.izin}, Alpa ${ctx.alpa}\n\nCatatan Musyrif:\n_${ctx.catatanUmum}_\n\n_Jazakumullahu khairan katsiran._`;
             const ta = document.createElement('textarea');
             ta.value = text;
             document.body.appendChild(ta);
@@ -2802,7 +2802,7 @@
                             <div class="min-w-0">
                                 <h4 class="text-sm font-bold text-slate-900 dark:text-white truncate">${escapeHtml(s.nama)}</h4>
                                 <p class="text-[11px] text-slate-500 dark:text-slate-400">NIS ${escapeHtml(s.nis || '-')} · Kelas ${escapeHtml(s.kelas || '-')} · ${escapeHtml(s.kamar || '-')}</p>
-                                <span class="inline-block mt-0.5 text-[9px] font-semibold px-2 py-0.5 rounded bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300">${escapeHtml(s.mursyid || 'Mursyid Umum')}</span>
+                                <span class="inline-block mt-0.5 text-[9px] font-semibold px-2 py-0.5 rounded bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300">${escapeHtml(s.mursyid || 'Musyrif Umum')}</span>
                             </div>
                         </div>
                         <div class="flex items-center gap-1 shrink-0">
@@ -2830,7 +2830,7 @@
                         </div>
                         <p class="text-xs text-slate-600 dark:text-slate-300 font-medium">QS. ${escapeHtml(st.surah)} : ${escapeHtml(st.mulai)} - ${escapeHtml(st.selesai)}</p>
                         <div class="flex items-center justify-between text-[11px] pt-0.5">
-                            <span class="text-slate-400 truncate pr-2">${escapeHtml(st.catatan || '-')} · <span class="text-emerald-600 dark:text-emerald-400 font-medium">${escapeHtml(st.mursyid || 'Mursyid')}</span></span>
+                            <span class="text-slate-400 truncate pr-2">${escapeHtml(st.catatan || '-')} · <span class="text-emerald-600 dark:text-emerald-400 font-medium">${escapeHtml(st.mursyid || 'Musyrif')}</span></span>
                             <div class="flex items-center gap-2 shrink-0">
                                 <button type="button" onclick="openSetoranModal('${escapeHtml(st.id)}')" class="text-emerald-600 dark:text-emerald-400 font-bold hover:underline flex items-center gap-0.5"><i data-lucide="pencil" class="w-3 h-3"></i> Edit</button>
                                 <button type="button" data-col="setoran" data-id="${escapeHtml(st.id)}" data-label="${escapeHtml(st.santriNama + ' - ' + st.surah)}" onclick="requestDeleteFromEl(this)" class="text-slate-400 hover:text-rose-600"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
@@ -2917,7 +2917,7 @@
                         </div>
                         <p class="text-xs text-slate-600 dark:text-slate-300">${escapeHtml(ad.keterangan)}</p>
                         <div class="flex items-center justify-between text-[10px] text-slate-400 pt-0.5">
-                            <span>Dicatat oleh: ${escapeHtml(ad.mursyid || 'Mursyid')}</span>
+                            <span>Dicatat oleh: ${escapeHtml(ad.mursyid || 'Musyrif')}</span>
                             <div class="flex items-center gap-2.5 shrink-0">
                                 <button type="button" onclick="openAdabModal('${escapeHtml(ad.id)}')" class="text-amber-600 dark:text-amber-400 font-bold hover:underline flex items-center gap-0.5"><i data-lucide="pencil" class="w-3 h-3"></i> Edit</button>
                                 <button type="button" data-col="adab" data-id="${escapeHtml(ad.id)}" data-label="${escapeHtml(ad.santriNama)}" onclick="requestDeleteFromEl(this)" class="hover:text-rose-600"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
@@ -2954,6 +2954,6 @@
         });
     </script>
 <script src="config.js"></script>
-<script src="addon.js"></script>
+<script src="addon.js?v=5"></script>
 </body>
 </html>
