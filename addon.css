@@ -59,3 +59,17 @@ details summary{display:flex;justify-content:space-between;font-weight:700;curso
 #login.memuat .lpanel>:not(svg):not(.lname),#login.memuat .lside{display:none}
 #login.memuat{display:grid;place-items:center}#login.memuat .lbox{display:block;max-width:300px;width:100%;box-shadow:none;background:none}
 .sheet .tutup{float:right;width:32px;height:32px;border-radius:99px;background:#f1f5f9;color:#475569}
+/* Login: latar samar, kartu kaca, posisi tengah */
+#login{display:flex;padding:20px;background:radial-gradient(circle at 12% 10%,#bbf7d0 0,transparent 45%),radial-gradient(circle at 90% 88%,#fde68a88 0,transparent 45%),#f3faf5}
+#login:before{content:"";position:fixed;inset:-10%;background:url(myrtq-512.png) center/min(130vw,900px) no-repeat;opacity:.09;filter:blur(5px);mix-blend-mode:multiply;pointer-events:none}
+.lbox{position:relative;margin:auto;width:100%;max-width:400px;background:#ffffffc7;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid #ffffff;box-shadow:0 24px 60px -24px #0b3d2466}
+.lbox input{background:#ffffffd9}
+@media(min-width:1024px){.lbox{max-width:980px}}
+/* Login: latar samar, posisi tengah di HP dan PC */
+#login{display:flex;min-height:100dvh;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));background:radial-gradient(circle at 10% 8%,#bfe8cc 0,transparent 42%),radial-gradient(circle at 92% 90%,#f6dfa0 0,transparent 40%),linear-gradient(160deg,#eef8f0,#fbf6ee)}
+#login:before{content:"";position:fixed;inset:0;background:url(myrtq-512.png) center/min(130vmin,900px) no-repeat;opacity:.13;filter:blur(3px);mix-blend-mode:multiply;pointer-events:none}
+#login .lbox{position:relative;margin:auto;width:100%;background:#ffffffb8;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid #ffffffd9}
+#login .lpanel input{background:#ffffffcc}
+@media(max-width:1023px){ #login .lbox{max-width:390px} #login .lbox svg{width:92px;height:92px} }
+@media(min-width:1024px){ #login .lbox{max-width:980px} }
+#login.memuat .lbox{background:none;border:0;-webkit-backdrop-filter:none;backdrop-filter:none;margin:auto;max-width:300px}
