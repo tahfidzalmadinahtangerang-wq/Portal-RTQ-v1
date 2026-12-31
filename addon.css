@@ -1,6 +1,6 @@
 #login{position:fixed;inset:0;z-index:100;overflow:auto;background:#fbf6ee;padding:12px;font-family:'Plus Jakarta Sans',sans-serif;color:#0b3d24}
 .lbox{max-width:420px;margin:auto;background:#fff;border-radius:24px;overflow:hidden;text-align:center;box-shadow:0 20px 40px -20px #0b3d2455;animation:up .6s ease both}
-.lside{aspect-ratio:714/586;background:url(banner.jpg) center/cover}
+.lside{display:none}
 .lpanel{padding:16px 24px 24px;font-size:13px}
 .lbox svg{width:104px;height:104px;margin:auto}
 .lbox svg path{fill-opacity:0;stroke-width:5;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s ease forwards,fill .8s 1.7s forwards}
@@ -26,7 +26,7 @@ body[data-role=ortu] :is([onclick^="openSantriModal"],[onclick^="openSetoranModa
   #app-shell>nav button{flex-direction:row;gap:12px;padding:12px}
   #login{display:grid;place-items:center}
   .lbox{max-width:980px;width:100%;display:grid;grid-template-columns:5fr 7fr}
-  .lside{order:2;aspect-ratio:auto;min-height:640px;background:url(hero.jpg) center bottom/cover}
+  .lside{display:block;order:2;aspect-ratio:auto;min-height:640px;background:url(hero.jpg) center bottom/cover}
   .lpanel{padding:28px 48px;align-self:center}
   .sheet{align-items:center}.sheet>div{border-radius:24px}
 }
@@ -56,3 +56,6 @@ body[data-role=ortu] :is([data-tab="tab-santri"],[data-tab="tab-tahfidz"],[data-
 .o-head h2{font-size:20px;font-weight:800}.o-head small{opacity:.85;display:block}.o-head button{border:1px solid #ffffff66;border-radius:99px;padding:5px 12px;font-size:12px}
 details summary{display:flex;justify-content:space-between;font-weight:700;cursor:pointer}details summary span{color:#64748b;font-weight:400}details p{border-top:1px solid #eef4f0;padding:6px 0;margin-top:6px}
 @media print{.page{display:none!important}}
+#login.memuat .lpanel>:not(svg):not(.lname),#login.memuat .lside{display:none}
+#login.memuat{display:grid;place-items:center}#login.memuat .lbox{display:block;max-width:300px;width:100%;box-shadow:none;background:none}
+.sheet .tutup{float:right;width:32px;height:32px;border-radius:99px;background:#f1f5f9;color:#475569}
